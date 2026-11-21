@@ -1,0 +1,38 @@
+use geobounds;
+use gridcover;
+
+fn curlew_finite(values: vector) -> bool {
+    let mut i = 0;
+    while i < len(values) {
+        let value = at(values, i);
+        if !(value - value == 0.0) {
+            return false;
+        }
+        i += 1;
+    }
+    true
+}
+
+fn curlew_compute(east: vector, north: vector, cell: f64) -> vector {
+    let box = geobounds_extent(east, north);
+    let cells = gridcover_cells(box, cell);
+    if len(cells) == 0 {
+        return [];
+    }
+    let count = (at(cells, 2) - at(cells, 0) + 1.0) * (at(cells, 3) - at(cells, 1) + 1.0);
+    if count > 9007199254740991.0 {
+        return [];
+    }
+    [at(cells, 0), at(cells, 1), at(cells, 2), at(cells, 3), count]
+}
+
+// Plan grid tiles covering every observation in a projected point survey.
+// Returns [first column, first row, last column, last row, tile count]. Both bounds are inclusive; coordinates must already use the same projected CRS.
+pub fn curlew_tile(east: vector, north: vector, cell: f64) -> vector {
+    if !curlew_finite(east) { return []; }
+    if !curlew_finite(north) { return []; }
+    if !(cell > 0.0 && cell - cell == 0.0) { return []; }
+    let result = curlew_compute(east, north, cell);
+    if !curlew_finite(result) { return []; }
+    result
+}

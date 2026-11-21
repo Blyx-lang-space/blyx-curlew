@@ -1,0 +1,57 @@
+{
+  "name": "blyx-curlew",
+  "displayName": "Blyx Curlew",
+  "description": "Plan grid tiles covering every observation in a projected point survey.",
+  "version": "0.1.0",
+  "publisher": "RahulChaube",
+  "license": "(MIT OR Apache-2.0)",
+  "icon": "logo.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "blyx",
+    "curlew",
+    "framework"
+  ],
+  "homepage": "https://www.blyx-lang.space/packages/curlew",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-curlew.git",
+    "directory": "editor"
+  },
+  "bugs": {
+    "url": "https://github.com/Rahulchaube1/blyx-curlew/issues"
+  },
+  "extensionDependencies": [
+    "RahulChaube.blyx-language"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets/framework.json"
+      }
+    ],
+    "walkthroughs": [
+      {
+        "id": "curlew.start",
+        "title": "Get started with Curlew",
+        "description": "Plan grid tiles covering every observation in a projected point survey.",
+        "steps": [
+          {
+            "id": "run",
+            "title": "Run the Curlew example",
+            "description": "Create an empty .blyx file, insert blyx-curlew-demo and choose **Blyx: Run File**.\n[Open the documentation](https://www.blyx-lang.space/packages/curlew)",
+            "media": {
+              "markdown": "walkthrough.md"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
