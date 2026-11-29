@@ -6,6 +6,9 @@ Plan grid tiles covering every observation in a projected point survey. This Bly
 
 Truncating a negative coordinate toward zero puts a survey point in the wrong tile. Include both extrema and use mathematical floor. [Shapely, geometry bounds](https://shapely.readthedocs.io/en/stable/reference/shapely.bounds.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-curlew](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-curlew.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-curlew)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-curlew** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-curlew-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/curlew#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-curlew-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-curlew-starter-0.1.0.zip)
