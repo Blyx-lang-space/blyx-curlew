@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(curlew_batch_header());
+    println!(curlew_batch_record("-1,4\t1,3\t2.0"));
+    println!(curlew_batch_record("0\t0\t1.0"));
+}
