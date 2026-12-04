@@ -1,0 +1,11 @@
+use std::cli;
+use std::text;
+use window;
+use batch;
+
+fn main() {
+    let binding = curlew_bind_columns("trace_id\tcell\tnorth\teast");
+    let result = curlew_bound_record(binding, "request-42\t2.0\t1,3\t-1,4");
+    println!("Bound result");
+    println!(result);
+}
